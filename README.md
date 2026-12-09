@@ -92,4 +92,4 @@ wangchu-reporting/
 
 ## 来源与授权
 
-方法来自 B 站视频 [今日王处小课堂，汇报能力才是职场最顶级的焚诀](https://www.bilibili.com/video/BV1xgkQz1E7X)。代码 [MIT](LICENSE)，拿去用，改完记得也讲得漂亮点。可以确定的是，明年这个时候，你至少不用再为汇报发愁。
+方法来自 B 站视频 [今日王处小课堂，汇报能力才是职场最顶级的焚诀](https://www.bilibili.com/video/BV1xgkQz1E7X)。代码 [MIT](LICENSE)，拿去用，改完记得也讲得漂亮点。可以确定的是，明年这个时候，你至少不用再为汇报发愁。记得给我一个star哦。
