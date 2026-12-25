@@ -58,7 +58,11 @@
 
 ## 装上
 
-把仓库地址丢给你的 agent，让它把 skill 装进本地 skills 目录，剩下的它自己会干。
+想先不折腾本地环境看效果，可以直接[在浏览器里运行「王处汇报法」整理汇报稿](https://socialistic.ai/zh/skill/wangchu-reporting-ce4e57?utm_source=github&utm_medium=readme&utm_campaign=20261223-year-end-seasonal-needs-tools&utm_content=hyperlink)（免本地安装、免个人 API Key，按七步流程产出带 `[待补充：xx]` 的 Markdown 汇报稿，再拿去接 PPT 或继续改）。
+
+[![在线试用 王处汇报法](https://socialistic.ai/api/embed/wangchu-reporting-ce4e57?lang=zh)](https://socialistic.ai/zh/skill/wangchu-reporting-ce4e57?utm_source=github&utm_medium=readme&utm_campaign=20261223-year-end-seasonal-needs-tools&utm_content=badge)
+
+如果本地装进自己的 agent 使用，把仓库地址丢给你的 agent，让它把 skill 装进本地 skills 目录，剩下的它自己会干。
 
 ```text
 把 https://github.com/Terencesun/wangchu-reporting 装成我的 skill，本体在 skill 目录
